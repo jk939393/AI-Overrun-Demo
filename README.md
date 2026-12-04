@@ -1,2 +1,27 @@
-# AI-Overrun-Demo
-Free Windows BUILD 2.1 demo for AI Overrun, a robot-city sandbox with vehicle crash physics.
+# AI Overrun — BUILD 2.1 Windows demo
+
+Play as maintenance robot Pip in an in-development, open-world city sandbox. Explore on foot, take a vehicle, test the crash physics, and try the three-uplink mission. The demo is free.
+
+## Download
+
+**[Get BUILD 2.1 for Windows](https://github.com/jk939393/AI-Overrun-Demo/releases/tag/v2.1-demo)** from this repository's release assets. Choose the game ZIP, not GitHub's automatically generated source-code archives.
+
+You can also use [itch.io](https://jk9393.itch.io/ai-overrun), [Game Jolt](https://gamejolt.com/games/ai-overrun/1125475), or the [official game site](https://ai-overrun-game.jk939393.chatgpt.site/).
+
+Release ZIP: 1,034,125,017 bytes (about 986 MiB). SHA-256: `A23FAFB757B7CC8D1569584BC40ABDD92C82F97F3BE1D0AB4676E27F7AD7F85D`.
+
+## Install
+
+On a Windows 64-bit PC, download the game ZIP, extract the entire folder, and run `AIOverrun.exe` inside `AI Overrun - Full District BUILD 2.1`. Keep the extracted `AIOverrun` and `Engine` folders beside the launcher. The minimum CPU, GPU, RAM, and Windows version have not yet been validated.
+
+## Controls
+
+- On foot: WASD move, mouse look, E enter a nearby vehicle.
+- Driving: W accelerate, S brake or reverse, A/D steer, Space handbrake, E exit.
+- H or V changes camera. F1 opens the full in-game controls overlay.
+
+## Content and development status
+
+This is a work-in-progress demo. It contains graphic violence, blood and gore, including violence against civilians. Some code, sounds, and district wall/storefront textures were created with AI assistance. The [itch.io page](https://jk9393.itch.io/ai-overrun) carries the current gameplay description and disclosures.
+
+This repository is a download mirror and information page; it does not contain the game's source code.
