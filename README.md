@@ -35,3 +35,14 @@ If Windows reports a missing `MSVCP140.dll`, `VCRUNTIME140.dll`, or `VCRUNTIME14
 This is a work-in-progress demo. It contains graphic violence, blood and gore, including violence against civilians. Some code, sounds, and district wall/storefront textures were created with AI assistance. The [itch.io page](https://jk9393.itch.io/ai-overrun) carries the current gameplay description and disclosures.
 
 This repository is a download mirror and information page; it does not contain the game's source code.
+
+
+## Scoop install preview
+
+If you already use Scoop on 64-bit Windows, this [preview manifest](ai-overrun-demo.json) uses the same BUILD 2.1 release ZIP and checks its SHA-256:
+
+```powershell
+scoop install https://raw.githubusercontent.com/jk939393/AI-Overrun-Demo/main/ai-overrun-demo.json
+```
+
+Open **AI Overrun Demo** from the Start menu. The Windows runtime guidance under [Install](#install) also applies here. A complete Scoop install and uninstall still need validation.
