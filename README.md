@@ -12,6 +12,10 @@ You can also use [itch.io](https://jk9393.itch.io/ai-overrun), [Game Jolt](https
 
 Release ZIP: 1,034,125,017 bytes (about 986 MiB). SHA-256: `A23FAFB757B7CC8D1569584BC40ABDD92C82F97F3BE1D0AB4676E27F7AD7F85D`.
 
+## Try it in your browser
+
+[Play Living City](https://ai-overrun-living-city.jk939393.chatgpt.site/) is the earlier free browser prototype. Use a keyboard and mouse on a computer. BUILD 2.1 Full District is the Windows download above.
+
 ## Install
 
 On a Windows 64-bit PC, download the game ZIP, extract the entire folder, and run `AIOverrun.exe` inside `AI Overrun - Full District BUILD 2.1`. Keep the extracted `AIOverrun` and `Engine` folders beside the launcher. The minimum CPU, GPU, RAM, and Windows version have not yet been validated.
