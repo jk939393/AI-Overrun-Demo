@@ -22,6 +22,8 @@ Release ZIP: 1,034,125,017 bytes (about 986 MiB). SHA-256: `A23FAFB757B7CC8D1569
 
 [Play Living City](https://ai-overrun-living-city.jk939393.chatgpt.site/) is the earlier free browser prototype. Use a keyboard and mouse on a computer. BUILD 2.1 Full District is the Windows download above.
 
+On slower connections, [play Living City with smaller textures](https://ai-overrun-living-city.jk939393.chatgpt.site/?src=github&lite=1).
+
 Choose **Begin Overrun**. Use **WASD** to move or drive, the **mouse** to look, **E** to enter or exit a vehicle, and **Esc** to pause. [Watch the 10-second spider walker gameplay clip](https://ai-overrun-demo-download.jk939393.chatgpt.site/living-city-preview?src=github).
 
 On a touch-only device with WebGL 2, [try the experimental touch controls](https://ai-overrun-living-city.jk939393.chatgpt.site/?src=github&touch=1). [Watch nine seconds of touch gameplay](https://ai-overrun-game.jk939393.chatgpt.site/press?src=github#touch-gameplay), captured in Chrome device emulation.
