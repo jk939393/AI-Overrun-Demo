@@ -1,0 +1,24 @@
+{
+    "version": "2.1",
+    "description": "Free Windows sandbox demo. Explore a robot-run district on foot or by vehicle and try the three-uplink mission.",
+    "homepage": "https://ai-overrun-game.jk939393.chatgpt.site/",
+    "license": "Proprietary",
+    "notes": [
+        "Open AI Overrun Demo from the Start menu. Press F1 for the full keyboard and mouse controls.",
+        "The demo contains graphic in-game violence, blood and gore. Some code, audio and district textures were AI-assisted.",
+        "If Windows reports a missing MSVCP140.dll, VCRUNTIME140.dll or VCRUNTIME140_1.dll, install or repair the Microsoft Visual C++ v14 Redistributable (x64): https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist/"
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/jk939393/AI-Overrun-Demo/releases/download/v2.1-demo/AI-Overrun-BUILD-2.1-Full-District-dba2396.zip",
+            "hash": "a23fafb757b7cc8d1569584bc40abdd92c82f97f3be1d0ab4676e27f7ad7f85d"
+        }
+    },
+    "extract_dir": "AI Overrun - Full District BUILD 2.1",
+    "shortcuts": [
+        [
+            "AIOverrun.exe",
+            "AI Overrun Demo"
+        ]
+    ]
+}
