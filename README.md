@@ -16,7 +16,7 @@ You can also use [itch.io](https://jk9393.itch.io/ai-overrun), [Game Jolt](https
 
 Release ZIP: 1,034,125,017 bytes (about 986 MiB). SHA-256: `A23FAFB757B7CC8D1569584BC40ABDD92C82F97F3BE1D0AB4676E27F7AD7F85D`.
 
-[Watch the released Windows BUILD 2.1 preview](https://ai-overrun-game.jk939393.chatgpt.site/press#windows-demo-preview) (9 seconds, silent).
+[Watch Windows BUILD 2.1 gameplay](https://ai-overrun-game.jk939393.chatgpt.site/press?src=github#windows-demo-footage) (12 seconds, silent). The clip shows Pip on foot and behind the wheel in Full District.
 
 ## Try it in your browser
 
