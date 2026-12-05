@@ -51,7 +51,7 @@ If you already use Scoop on 64-bit Windows, this [preview manifest](ai-overrun-d
 scoop install https://raw.githubusercontent.com/jk939393/AI-Overrun-Demo/main/ai-overrun-demo.json
 ```
 
-Open **AI Overrun Demo** from the Start menu. The Windows runtime guidance under [Install](#install) also applies here. A complete Scoop install and uninstall still need validation.
+Open **AI Overrun Demo** from the Start menu. The Windows runtime guidance under [Install](#install) also applies here. Verified with Scoop 0.6.0 on Windows using the cached, checksum-matched release ZIP. The game launched from the Start menu shortcut target. Run `scoop uninstall ai-overrun-demo` to remove the game and its shortcut.
 
 
 ## Embed the Windows demo
