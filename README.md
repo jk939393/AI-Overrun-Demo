@@ -30,7 +30,7 @@ On a touch-only device with WebGL 2, [try the experimental touch controls](https
 
 ## Install
 
-[Guía de instalación en español](https://ai-overrun-demo-download.jk939393.chatgpt.site/es?src=github).
+[Guía de instalación en español](https://ai-overrun-demo-download.jk939393.chatgpt.site/es?src=github) · [Instalação e controles em português](https://ai-overrun-game.jk939393.chatgpt.site/demo-windows-pt-br?src=github).
 
 On a 64-bit Windows PC, allow about 2.5 GB for the ZIP and extracted game. Right-click the downloaded ZIP, choose **Extract All**, and run `AIOverrun.exe` inside `AI Overrun - Full District BUILD 2.1`. Keep the extracted `AIOverrun` and `Engine` folders beside the launcher. The minimum CPU, GPU, RAM, and Windows version have not yet been validated.
 
