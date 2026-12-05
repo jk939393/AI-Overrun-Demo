@@ -8,6 +8,10 @@ Play as maintenance robot Pip in an in-development, open-world city sandbox. Exp
 
 [View release notes and files](https://github.com/jk939393/AI-Overrun-Demo/releases/tag/v2.1-demo).
 
+If the GitHub download is unavailable, [get the same Windows ZIP from the official download page](https://ai-overrun-demo-download.jk939393.chatgpt.site/?src=github).
+
+
+
 You can also use [itch.io](https://jk9393.itch.io/ai-overrun), [Game Jolt](https://gamejolt.com/games/ai-overrun/1125475), or the [official game site](https://ai-overrun-game.jk939393.chatgpt.site/).
 
 Release ZIP: 1,034,125,017 bytes (about 986 MiB). SHA-256: `A23FAFB757B7CC8D1569584BC40ABDD92C82F97F3BE1D0AB4676E27F7AD7F85D`.
