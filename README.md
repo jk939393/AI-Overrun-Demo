@@ -4,7 +4,9 @@ Play as maintenance robot Pip in an in-development, open-world city sandbox. Exp
 
 ## Download
 
-**[Get BUILD 2.1 for Windows](https://github.com/jk939393/AI-Overrun-Demo/releases/tag/v2.1-demo)** from this repository's release assets. Choose the game ZIP, not GitHub's automatically generated source-code archives.
+**[Download BUILD 2.1 for Windows (986 MiB)](https://github.com/jk939393/AI-Overrun-Demo/releases/download/v2.1-demo/AI-Overrun-BUILD-2.1-Full-District-dba2396.zip)**
+
+[View release notes and files](https://github.com/jk939393/AI-Overrun-Demo/releases/tag/v2.1-demo).
 
 You can also use [itch.io](https://jk9393.itch.io/ai-overrun), [Game Jolt](https://gamejolt.com/games/ai-overrun/1125475), or the [official game site](https://ai-overrun-game.jk939393.chatgpt.site/).
 
