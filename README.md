@@ -50,3 +50,14 @@ scoop install https://raw.githubusercontent.com/jk939393/AI-Overrun-Demo/main/ai
 ```
 
 Open **AI Overrun Demo** from the Start menu. The Windows runtime guidance under [Install](#install) also applies here. A complete Scoop install and uninstall still need validation.
+
+
+## Embed the Windows demo
+
+For articles and roundups, use the official itch.io widget to link readers to the free Windows BUILD 2.1 download.
+
+```html
+<iframe title="AI Overrun BUILD 2.1 on itch.io" src="https://itch.io/embed/5503615" width="552" height="167" style="max-width:100%;border:0" loading="lazy"></iframe>
+```
+
+Sites without iframe support can link to the [itch.io listing](https://jk9393.itch.io/ai-overrun). For in-browser play, link to the [separate Living City prototype](https://ai-overrun-living-city.jk939393.chatgpt.site/).
