@@ -81,3 +81,7 @@ For articles and roundups, use the official itch.io widget to link readers to th
 ```
 
 Sites without iframe support can link to the [itch.io listing](https://jk9393.itch.io/ai-overrun). For a browser roundup, link directly to [Weaver Run](https://ai-overrun-living-city.jk939393.chatgpt.site/weaver-drive?src=github#hull=97) so readers can play without an account or download. The [13-second clip and controls guide](https://ai-overrun-living-city.jk939393.chatgpt.site/weaver-drive-preview?src=github) shows how to board, drive and brake.
+
+## Creator and distributor inquiries
+
+[Open a public inquiry with AI Overrun](https://github.com/jk939393/AI-Overrun-Demo/issues/new?title=Creator%20or%20distributor%20inquiry&body=What%20are%20you%20planning%20to%20publish%3F%0A%0ALink%20to%20your%20public%20channel%2C%20community%20or%20publication%3A%0A%0AEstimated%20date%2C%20if%20known%3A%0A%0AWhat%20do%20you%20need%20from%20AI%20Overrun%3F%0A%0AThis%20is%20a%20public%20issue.%20Please%20leave%20out%20private%20contact%20details%2C%20credentials%20and%20private%20links.) if you are planning a video, roundup or game listing and need build details or controls. Include a link to your public channel or publication and the expected date if you know it. GitHub sign-in is required. Leave out private contact details and links.
