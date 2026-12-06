@@ -2,6 +2,8 @@
 
 Play as maintenance robot Pip in an in-development, open-world city sandbox. Explore on foot, take a vehicle, test the crash physics, and try the three-uplink mission. The demo is free.
 
+**[Play Weaver Run in your browser](https://ai-overrun-living-city.jk939393.chatgpt.site/?src=github&lite=1&challenge=weaver)** · A 60 m driving challenge in the separate Living City prototype. No install required.
+
 ## Download
 
 **[Download BUILD 2.1 for Windows (986 MiB)](https://github.com/jk939393/AI-Overrun-Demo/releases/download/v2.1-demo/AI-Overrun-BUILD-2.1-Full-District-dba2396.zip)**
@@ -20,7 +22,7 @@ Release ZIP: 1,034,125,017 bytes (about 986 MiB). SHA-256: `A23FAFB757B7CC8D1569
 
 ## Try it in your browser
 
-[Play Living City](https://ai-overrun-living-city.jk939393.chatgpt.site/) is the earlier free browser prototype. Use a keyboard and mouse on a computer. BUILD 2.1 Full District is the Windows download above.
+[Play Living City](https://ai-overrun-living-city.jk939393.chatgpt.site/?src=github) is the earlier free browser prototype. Use a keyboard and mouse on a computer. BUILD 2.1 Full District is the Windows download above.
 
 On slower connections, [play Living City with smaller textures](https://ai-overrun-living-city.jk939393.chatgpt.site/?src=github&lite=1).
 
