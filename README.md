@@ -24,7 +24,7 @@ Release ZIP: 1,034,125,017 bytes (about 986 MiB). SHA-256: `A23FAFB757B7CC8D1569
 
 [Play Living City](https://ai-overrun-living-city.jk939393.chatgpt.site/?src=github) is the earlier free browser prototype. Use a keyboard and mouse on a computer. BUILD 2.1 Full District is the Windows download above.
 
-On slower connections, [play Living City with smaller textures](https://ai-overrun-living-city.jk939393.chatgpt.site/?src=github&lite=1).
+Smaller textures load by default. On desktop, [play Living City with full textures](https://ai-overrun-living-city.jk939393.chatgpt.site/?src=github&lite=0).
 
 [Try Weaver Run](https://ai-overrun-living-city.jk939393.chatgpt.site/?src=github&lite=1&challenge=weaver). Take the blue spider walker 60 meters through Neon Harbor and keep at least half its hull. Start at the crosswalk, go right with **D** or **Right Arrow**, press **E** to board, and use **W** or **Up Arrow** to drive.
 
