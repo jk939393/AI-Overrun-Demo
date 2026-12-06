@@ -74,4 +74,4 @@ For articles and roundups, use the official itch.io widget to link readers to th
 <iframe title="AI Overrun BUILD 2.1 on itch.io" src="https://itch.io/embed/5503615" width="552" height="167" style="max-width:100%;border:0" loading="lazy"></iframe>
 ```
 
-Sites without iframe support can link to the [itch.io listing](https://jk9393.itch.io/ai-overrun). For in-browser play, link to the [separate Living City prototype](https://ai-overrun-living-city.jk939393.chatgpt.site/).
+Sites without iframe support can link to the [itch.io listing](https://jk9393.itch.io/ai-overrun). For a browser roundup, link directly to [Weaver Run](https://ai-overrun-living-city.jk939393.chatgpt.site/weaver-drive?src=github#hull=97) so readers can play without an account or download. The [13-second clip and controls guide](https://ai-overrun-living-city.jk939393.chatgpt.site/weaver-drive-preview?src=github) shows how to board, drive and brake.
