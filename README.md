@@ -16,6 +16,8 @@ Play as maintenance robot Pip in an in-development, open-world city sandbox. Exp
 
 If the GitHub download is unavailable, [get the same Windows ZIP from the official download page](https://ai-overrun-demo-download.jk939393.chatgpt.site/?src=github).
 
+If you already use the itch app on Windows, you can [open its Build 2.1 install dialog from the official download page](https://ai-overrun-demo-download.jk939393.chatgpt.site/?src=github#itch-app).
+
 
 
 You can also use [itch.io](https://jk9393.itch.io/ai-overrun), [Game Jolt](https://gamejolt.com/games/ai-overrun/1125475), or the [official game site](https://ai-overrun-game.jk939393.chatgpt.site/).
