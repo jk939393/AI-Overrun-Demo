@@ -6,7 +6,7 @@ Play as maintenance robot Pip in an in-development, open-world city sandbox. Exp
 
 **[Play Weaver Run in your browser](https://ai-overrun-living-city.jk939393.chatgpt.site/weaver-drive?src=github#hull=97)** · Drive an eight-legged walker 60 m through city traffic. Can you beat 97% hull? Free, with no account or download.
 
-**Browser controls** · D or Right Arrow to approach the blue walker, E to board, W or Up Arrow to accelerate, A/D or Left/Right Arrow to steer, and Space to brake. H or V changes the camera and Esc pauses. Use a desktop browser with WebGL 2. On a phone, [watch the experimental touch controls and try the 94% challenge](https://ai-overrun-living-city.jk939393.chatgpt.site/weaver-drive-touch-guide?src=github).
+**Browser controls** · D or Right Arrow to approach the blue walker, E to board, W or Up Arrow to accelerate, A/D or Left/Right Arrow to steer, and Space to brake. H or V changes the camera and Esc pauses. Use a desktop browser with WebGL 2. On a phone with WebGL 2, [watch the 10-second clip and try the 86% challenge](https://ai-overrun-living-city.jk939393.chatgpt.site/weaver-drive-touch-finish?src=github). With experimental touch controls, drag the left pad right to approach, tap **Enter / exit** to board, drag up to drive, angle left or right to steer, and hold **Handbrake** to slow down.
 
 ## Download
 
