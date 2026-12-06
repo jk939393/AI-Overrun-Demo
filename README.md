@@ -24,6 +24,8 @@ Release ZIP: 1,034,125,017 bytes (about 986 MiB). SHA-256: `A23FAFB757B7CC8D1569
 
 On slower connections, [play Living City with smaller textures](https://ai-overrun-living-city.jk939393.chatgpt.site/?src=github&lite=1).
 
+[Try Weaver Run](https://ai-overrun-living-city.jk939393.chatgpt.site/?src=github&lite=1&challenge=weaver). Take the blue spider walker 60 meters through Neon Harbor and keep at least half its hull. Start at the crosswalk, go right with **D** or **Right Arrow**, press **E** to board, and use **W** or **Up Arrow** to drive.
+
 Choose **Begin Overrun**. Use **WASD** to move or drive, the **mouse** to look, **E** to enter or exit a vehicle, and **Esc** to pause. [Watch the 10-second spider walker gameplay clip](https://ai-overrun-demo-download.jk939393.chatgpt.site/living-city-preview?src=github).
 
 On a touch-only device with WebGL 2, [try the experimental touch controls](https://ai-overrun-living-city.jk939393.chatgpt.site/?src=github&touch=1). [Watch nine seconds of touch gameplay](https://ai-overrun-game.jk939393.chatgpt.site/press?src=github#touch-gameplay), captured in Chrome device emulation.
