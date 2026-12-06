@@ -40,6 +40,8 @@ On a 64-bit Windows PC, allow about 2.5 GB for the ZIP and extracted game. Right
 
 If Windows reports a missing `MSVCP140.dll`, `VCRUNTIME140.dll`, or `VCRUNTIME140_1.dll`, install or repair the [Microsoft Visual C++ v14 Redistributable (x64)](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist/). Then reopen `AIOverrun.exe`.
 
+[Report whether BUILD 2.1 opened](https://ai-overrun-demo-download.jk939393.chatgpt.site/?src=github#windows-help). This optional setup report takes one click.
+
 ## Controls
 
 - On foot: WASD move, mouse look, E enter a nearby vehicle.
