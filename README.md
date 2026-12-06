@@ -2,7 +2,7 @@
 
 Play as maintenance robot Pip in an in-development, open-world city sandbox. Explore on foot, take a vehicle, test the crash physics, and try the three-uplink mission. The demo is free.
 
-**[Play Weaver Run in your browser](https://ai-overrun-living-city.jk939393.chatgpt.site/?src=github&lite=1&challenge=weaver)** · A 60 m driving challenge in the separate Living City prototype. No install required.
+**[Play Weaver Run in your browser](https://ai-overrun-living-city.jk939393.chatgpt.site/weaver-drive?src=github)** · A standalone 60 m driving challenge with keyboard and experimental touch controls. No install required.
 
 ## Download
 
@@ -26,7 +26,7 @@ Release ZIP: 1,034,125,017 bytes (about 986 MiB). SHA-256: `A23FAFB757B7CC8D1569
 
 Smaller textures load by default. On desktop, [play Living City with full textures](https://ai-overrun-living-city.jk939393.chatgpt.site/?src=github&lite=0).
 
-[Try Weaver Run](https://ai-overrun-living-city.jk939393.chatgpt.site/?src=github&lite=1&challenge=weaver). Take the blue spider walker 60 meters through Neon Harbor and keep at least half its hull. Start at the crosswalk, go right with **D** or **Right Arrow**, press **E** to board, and use **W** or **Up Arrow** to drive.
+[Try Weaver Run](https://ai-overrun-living-city.jk939393.chatgpt.site/weaver-drive?src=github). Take the blue spider walker 60 meters through Neon Harbor and keep at least half its hull. Start at the crosswalk, go right with **D** or **Right Arrow**, press **E** to board, and use **W** or **Up Arrow** to drive.
 
 Choose **Begin Overrun**. Use **WASD** to move or drive, the **mouse** to look, **E** to enter or exit a vehicle, and **Esc** to pause. [Watch the 10-second spider walker gameplay clip](https://ai-overrun-demo-download.jk939393.chatgpt.site/living-city-preview?src=github).
 
