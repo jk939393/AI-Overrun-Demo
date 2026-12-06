@@ -1,27 +1,17 @@
 # AI Overrun — BUILD 2.1 Windows demo
 
-[Windows install steps](#install) · [Windows controls](#controls) · [Browser demos](#try-it-in-your-browser)
-
 Play as maintenance robot Pip in an in-development, open-world city sandbox. Explore on foot, take a vehicle, test the crash physics, and try the three-uplink mission. The demo is free.
 
-**[Play Weaver Run in your browser](https://ai-overrun-living-city.jk939393.chatgpt.site/weaver-drive?src=github#hull=97)** · Drive an eight-legged walker 60 m through city traffic. Can you beat 97% hull? Free, with no account or download.
-
-**[Play the daily Weaver Run](https://ai-overrun-living-city.jk939393.chatgpt.site/weaver-daily?src=github)** · [Juega en español](https://ai-overrun-living-city.jk939393.chatgpt.site/weaver-daily-es?src=github) · [日本語でプレイ](https://ai-overrun-living-city.jk939393.chatgpt.site/weaver-daily-ja?src=github). The distance and minimum hull change at midnight UTC. Share your result to let friends replay the same goal.
-
-**Browser controls** · D or Right Arrow to approach the blue walker, E to board, W or Up Arrow to accelerate, A/D or Left/Right Arrow to steer, and Space to brake. H or V changes the camera and Esc pauses. Use a desktop browser with WebGL 2. On a phone with WebGL 2, [watch the 10-second clip and try the 86% challenge](https://ai-overrun-living-city.jk939393.chatgpt.site/weaver-drive-touch-finish?src=github). With experimental touch controls, drag the left pad right to approach, tap **Enter / exit** to board, drag up to drive, angle left or right to steer, and hold **Handbrake** to slow down.
+- **[Download BUILD 2.1 for 64-bit Windows (986 MiB)](https://github.com/jk939393/AI-Overrun-Demo/releases/download/v2.1-demo/AI-Overrun-BUILD-2.1-Full-District-dba2396.zip)** · [Install steps](#install) · [Windows controls](#controls)
+- **[Play Weaver Run in your browser](https://ai-overrun-living-city.jk939393.chatgpt.site/weaver-drive?src=github#hull=97)** · Drive an eight-legged walker through city traffic. Can you beat 97% hull? No account or download. [Browser controls](#browser-controls)
 
 ## Download
-
-**[Download BUILD 2.1 for Windows (986 MiB)](https://github.com/jk939393/AI-Overrun-Demo/releases/download/v2.1-demo/AI-Overrun-BUILD-2.1-Full-District-dba2396.zip)**
 
 [View release notes and files](https://github.com/jk939393/AI-Overrun-Demo/releases/tag/v2.1-demo).
 
 If the GitHub download is unavailable, [get the same Windows ZIP from the official download page](https://ai-overrun-demo-download.jk939393.chatgpt.site/?src=github).
 
 If you already use the itch app on Windows, you can [open its Build 2.1 install dialog from the official download page](https://ai-overrun-demo-download.jk939393.chatgpt.site/?src=github#itch-app).
-
-
-
 You can also use [itch.io](https://jk9393.itch.io/ai-overrun), [Game Jolt](https://gamejolt.com/games/ai-overrun/1125475), or the [official game site](https://ai-overrun-game.jk939393.chatgpt.site/).
 
 Release ZIP: 1,034,125,017 bytes (about 986 MiB). SHA-256: `A23FAFB757B7CC8D1569584BC40ABDD92C82F97F3BE1D0AB4676E27F7AD7F85D`.
@@ -47,6 +37,14 @@ If Windows reports a missing `MSVCP140.dll`, `VCRUNTIME140.dll`, or `VCRUNTIME14
 ## Try it in your browser
 
 **Weaver Run** is a standalone driving challenge. Drive 60 metres and finish with at least half your hull intact. Share your finish score to let someone else challenge it. Open **Give feedback** in Pause or Results to report anything that got in your way.
+
+**[Play the daily Weaver Run](https://ai-overrun-living-city.jk939393.chatgpt.site/weaver-daily?src=github)** · [Juega en español](https://ai-overrun-living-city.jk939393.chatgpt.site/weaver-daily-es?src=github) · [日本語でプレイ](https://ai-overrun-living-city.jk939393.chatgpt.site/weaver-daily-ja?src=github). The distance and minimum hull change at midnight UTC. Share your result to let friends replay the same goal.
+
+### Browser controls
+
+D or Right Arrow to approach the blue walker, E to board, W or Up Arrow to accelerate, A/D or Left/Right Arrow to steer, and Space to brake. H or V changes the camera. P or Esc pauses. Use a desktop browser with WebGL 2.
+
+On a phone with WebGL 2, [watch the 10-second clip and try the 86% challenge](https://ai-overrun-living-city.jk939393.chatgpt.site/weaver-drive-touch-finish?src=github). With experimental touch controls, drag the left pad right to approach, tap **Enter / exit** to board, drag up to drive, angle left or right to steer, and hold **Handbrake** to slow down.
 
 [Watch the 13-second Weaver Run clip](https://ai-overrun-living-city.jk939393.chatgpt.site/weaver-drive-preview?src=github) · [Guía en español](https://ai-overrun-living-city.jk939393.chatgpt.site/weaver-drive-preview-es?src=github) · [Guide en français](https://ai-overrun-living-city.jk939393.chatgpt.site/weaver-drive-preview-fr?src=github) · [Guia em português do Brasil](https://ai-overrun-living-city.jk939393.chatgpt.site/weaver-drive-preview-pt-br?src=github) · [日本語ガイド](https://ai-overrun-living-city.jk939393.chatgpt.site/weaver-drive-preview-ja?src=github) · [Spielanleitung auf Deutsch](https://ai-overrun-living-city.jk939393.chatgpt.site/weaver-drive-preview-de?src=github). The standard 60 m run is in English. The daily challenge has Spanish and Japanese controls and gameplay prompts.
 
