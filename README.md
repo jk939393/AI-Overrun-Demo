@@ -1,9 +1,10 @@
-# AI Overrun — BUILD 2.1 Windows demo
+# AI Overrun — free browser and Windows demos
 
-Play as maintenance robot Pip in an in-development, open-world city sandbox. Explore on foot, take a vehicle, test the crash physics, and try the three-uplink mission. The demo is free.
+Explore an in-development, open-world city sandbox on foot or behind the wheel. Try the browser prototype instantly, or download the Windows demo to play as maintenance robot Pip and try the three-uplink mission.
 
+- **[Play Living City R13 in your browser](https://ai-overrun-living-city.jk939393.chatgpt.site/?lite=1&src=github)** · The action sandbox with free roaming, driving and combat. Desktop keyboard and mouse. [Controls and experimental touch](#living-city-r13). Contains graphic fictional violence.
 - **[Download BUILD 2.1 for 64-bit Windows (986 MiB)](https://github.com/jk939393/AI-Overrun-Demo/releases/download/v2.1-demo/AI-Overrun-BUILD-2.1-Full-District-dba2396.zip)** · [Install steps](#install) · [Windows controls](#controls)
-- **[Play Weaver Run in your browser](https://ai-overrun-living-city.jk939393.chatgpt.site/weaver-drive?src=github#hull=97)** · Drive an eight-legged walker through city traffic. Can you beat 97% hull? No account or download. [Browser controls](#browser-controls)
+- **[Play Weaver Run in your browser](https://ai-overrun-living-city.jk939393.chatgpt.site/weaver-drive?src=github#hull=97)** · A separate driving challenge. Can you beat 97% hull? [Weaver Run controls](#browser-controls)
 
 ## Download
 
@@ -48,7 +49,9 @@ On a phone with WebGL 2, [watch the 10-second clip and try the 86% challenge](ht
 
 [Watch the 13-second Weaver Run clip](https://ai-overrun-living-city.jk939393.chatgpt.site/weaver-drive-preview?src=github) · [Guía en español](https://ai-overrun-living-city.jk939393.chatgpt.site/weaver-drive-preview-es?src=github) · [Guide en français](https://ai-overrun-living-city.jk939393.chatgpt.site/weaver-drive-preview-fr?src=github) · [Guia em português do Brasil](https://ai-overrun-living-city.jk939393.chatgpt.site/weaver-drive-preview-pt-br?src=github) · [日本語ガイド](https://ai-overrun-living-city.jk939393.chatgpt.site/weaver-drive-preview-ja?src=github) · [Spielanleitung auf Deutsch](https://ai-overrun-living-city.jk939393.chatgpt.site/weaver-drive-preview-de?src=github). The standard 60 m run is in English. The daily challenge has Spanish, Japanese, and Brazilian Portuguese controls and gameplay prompts.
 
-**Living City R13** is the earlier action prototype. [Play with smaller textures](https://ai-overrun-living-city.jk939393.chatgpt.site/?src=github) or [load full textures](https://ai-overrun-living-city.jk939393.chatgpt.site/?src=github&lite=0) on desktop. Choose **Begin Overrun**. Use **WASD** to move or drive, the **mouse** to look, **E** to enter or exit a vehicle, and **Esc** to pause. Contains graphic fictional violence.
+### Living City R13
+
+[Play with smaller textures](https://ai-overrun-living-city.jk939393.chatgpt.site/?lite=1&src=github) or [load full textures](https://ai-overrun-living-city.jk939393.chatgpt.site/?src=github&lite=0) on desktop. Choose **Begin Overrun**. Use **WASD** to move or drive, the **mouse** to look, **E** to enter or exit a vehicle, and **Esc** to pause. Contains graphic fictional violence.
 
 [Try Living City's experimental touch controls](https://ai-overrun-living-city.jk939393.chatgpt.site/?src=github&touch=1) on a touch-only device with WebGL 2. [Watch nine seconds of touch gameplay](https://ai-overrun-game.jk939393.chatgpt.site/press?src=github#touch-gameplay), captured in Chrome device emulation.
 
